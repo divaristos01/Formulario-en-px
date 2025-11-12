@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <header>
+            <section id="inicio">
+            <div class="titulo">
+                <h1>World Wildlife Fund</h1>
+            </div>
+            <div class="barra">
+                <nav>
+                    <a href="INICIO.html">INICIO</a>
+                    <a href="#informacion">INFO</a>
+                    <a href="animales.html">ANIMALES</a>
+                    <a href="#opinion">OPINIÓN</a>
+                    <a href="#contacto">CONTACTO</a>
+                    <a href="formulario.html">INICIO SESIÓN</a>
+                </nav>
+            </div>
+    </header>
+
+        <div id="izquierda">
+            <img src="imagen/logo.jpg">
+            <p id="texto1">World Wildlife Fund (WWF) es una organización internacional dedicada a la conservación de la naturaleza.
+                Su misión es detener la degradación del medio ambiente y construir un futuro en el que las personas vivan en armonía con la naturaleza. 
+                Trabaja en más de 100 países protegiendo especies en peligro, preservando ecosistemas y promoviendo el uso sostenible de los recursos naturales.</p>
+            <a id="enlace" href="https://www.worldwildlife.org/" target="_blank">PÁGINA PRINCIPAL</a>
+        </div>
+        <div id="derecha">
+            <h1 id="t1">REGÍSTRATE</h1>
+            <p id="texto2">Introduce obligatoriamente todas las áreas para que se pueda completar tu registro</p>
+            <form id="formulario">
+                <label>Nombre:</label>
+                <input type="text" id="nombre" maxlength="30"><br><br>
+
+                <label>Apellidos:</label>
+                <input type="text" id="apellidos" maxlength="80"><br><br>
+
+                <label>Género:</label>
+                <select id="genero">
+                    <option>Seleccione</option>
+                    <option>Masculino</option>
+                    <option>Femenino</option>
+                    <option>Otro</option>
+                </select><br><br>
+
+                <label>Correo:</label>
+                <input type="email" id="correo"><br><br>
+
+                <label>Contraseña:</label>
+                <input type="password" id="contrasena"><br><br>
+
+                <button type="submit" id="boton">Enviar</button>
+            </form>
+        </div>
+</body>
+</html>
